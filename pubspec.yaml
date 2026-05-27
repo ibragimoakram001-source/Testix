@@ -1,0 +1,23 @@
+name: eduquiz_pro
+description: A premium educational quiz application.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  file_picker: ^11.0.2
+  syncfusion_flutter_pdf: ^33.2.6
+  docx_to_text: ^1.0.1
+  shared_preferences: ^2.5.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
